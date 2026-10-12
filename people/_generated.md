@@ -49,6 +49,21 @@
 :::
 
 
+## Undergraduate Researchers
+
+::: {.member-grid}
+::: {.member-card}
+![](../assets/img/placeholder_member.svg){.member-photo fig-alt="Portrait of Junwon Lim"}
+<div class="member-name">Junwon Lim</div>
+<div class="member-role">Undergraduate Researcher</div>
+<div class="member-topics"><span class="topic-badge topic-xai">Privacy-aware XAI</span><span class="topic-badge topic-xai">Explanation Evaluation</span></div>
+
+<div class="member-links"><a href="https://github.com/Driedoutjerky" aria-label="GitHub" title="GitHub"><i class="bi bi-github"></i></a></div>
+:::
+
+:::
+
+
 ## External & Co-advised Students
 
 ::: {.member-grid}

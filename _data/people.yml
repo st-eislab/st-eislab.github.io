@@ -116,6 +116,22 @@ students:
   linkedin: null
   website: null
 
+- name: Junwon Lim
+  category: undergraduate
+  institution: SeoulTech
+  since: null
+  graduated: null
+  photo: null
+  photo_position: null
+  topics:
+    - Privacy-aware XAI
+    - Explanation Evaluation
+  thesis: null
+  current_position: null
+  email: null
+  github: https://github.com/Driedoutjerky
+  linkedin: null
+  website: null
 
 external:
 - name: Mario Lara

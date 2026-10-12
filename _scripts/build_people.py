@@ -8,12 +8,18 @@ DATA = ROOT / "_data" / "people.yml"
 STYLES = ROOT / "_data" / "topic_styles.yml"
 OUT = ROOT / "people" / "_generated.md"
 
-CATEGORY_LABELS = {"phd": "PhD Student", "masters": "Master's Student", "msc": "Master's Student"}
+CATEGORY_LABELS = {
+    "phd": "PhD Student",
+    "masters": "Master's Student",
+    "msc": "Master's Student",
+    "undergraduate": "Undergraduate Researcher",
+}
+
 GROUPS = [
     ("phd", "PhD Students"),
     ("masters", "Master's Students"),
+    ("undergraduate", "Undergraduate Researchers"),
 ]
-
 
 def esc(v):
     return html.escape(str(v), quote=True) if v not in (None, "") else ""

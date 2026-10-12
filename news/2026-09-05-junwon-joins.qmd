@@ -1,0 +1,14 @@
+---
+title: "Junwon Lim joins EIS Lab"
+date: 2026-09-05
+categories: [new members, people]
+description: "EIS Lab welcomes Junwon Lim as its first undergraduate researcher."
+---
+
+We welcome **Junwon Lim** as the first undergraduate researcher at EIS Lab.
+
+Junwon is interested in **privacy-aware explainable AI**. His current work focuses on comparing frameworks for evaluating the quality of AI-generated explanations.
+
+We look forward to working with him as he begins his research journey.
+
+[GitHub](https://github.com/Driedoutjerky)

@@ -9,18 +9,17 @@ submitted:
     #code:
     quartile: "Q1"
 
-  - title: "Selecting Context for Rule-Grounded Explanation Generation: A Small Language Model Study in Injection Moulding Quality Prediction"
-    venue: "Processes"
-    submitted_date: "2026-08"
+  - title: "Meteorological information, spatial configuration and interval reliability in multi-site, multi-horizon wind power forecasting"
+    venue: "Applied Energy"
+    submitted_date: "2026-10"
     #preprint: 
     #code:
-    quartile: "Q3"
+    quartile: "Q1"
+    
 working:
   - title: "Adaptive Physics-Guided Network for Cross-Cell State-of-Health Estimation Using Partial-Charging Electrochemical Impedance Spectroscopy"
 
   - title: "Ontological Commitments in Knowledge Reuse for Expert Systems: A Preventive Framework"
-
-  - title: "Quantifying the Value of Operational NWP and Multisite Information for 24-96 h Wind Power Forecasting"
 
   - title: "DyG-LA: Dynamic Graph Representation Learning via Linear Attention and Recurrent Matrix States"
 

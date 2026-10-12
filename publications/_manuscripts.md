@@ -10,9 +10,6 @@
 <div class="pub-body"><span class="pub-title">Ontological Commitments in Knowledge Reuse for Expert Systems: A Preventive Framework.</span></div>
 </div>
 <div class="pub-item manuscript-item">
-<div class="pub-body"><span class="pub-title">Quantifying the Value of Operational NWP and Multisite Information for 24-96 h Wind Power Forecasting.</span></div>
-</div>
-<div class="pub-item manuscript-item">
 <div class="pub-body"><span class="pub-title">DyG-LA: Dynamic Graph Representation Learning via Linear Attention and Recurrent Matrix States.</span></div>
 </div>
 <div class="pub-item manuscript-item">
@@ -29,7 +26,7 @@
 </div>
 <div class="pub-item manuscript-item">
 <div class="pub-body">
-<span class="pub-title">Selecting Context for Rule-Grounded Explanation Generation: A Small Language Model Study in Injection Moulding Quality Prediction.</span>
-<span class="pub-meta">Submitted to <em>Processes</em> · 2026-08 · <span class="venue-badge">Q3</span></span>
+<span class="pub-title">Meteorological information, spatial configuration and interval reliability in multi-site, multi-horizon wind power forecasting.</span>
+<span class="pub-meta">Submitted to <em>Applied Energy</em> · 2026-10 · <span class="venue-badge">Q1</span></span>
 </div>
 </div>

@@ -37,15 +37,15 @@ TRACE investigates how AI agents can generate and assess natural-language explan
 We develop AI methods for manufacturing systems, especially quality prediction and explanation. Current work combines symbolic representations and language models to produce grounded explanations for manufacturing decisions.
 
 :::: {.research-card}
-![](assets/img/research/ruleslm.png){.research-fig fig-alt="Rule-grounded natural-language explanations for manufacturing quality prediction"}
+![](assets/img/research/ruleslm.png){.research-fig fig-alt="Symbolic rules and contextual information passed to a small language model to generate a manufacturing quality explanation"}
 
 ::: {.research-body}
 ### RuleSLM — Grounded Natural-Language Explanations for Manufacturing Quality Prediction 
 
-RuleSLM investigates how small language models can communicate symbolic rules as natural-language explanations of manufacturing quality predictions. We examine how contextual knowledge and behavioral guidance influence the quality of the generated explanations. The aim is to connect the inspectability of rule-based models with accessible explanations, helping users understand predictions while retaining a clear connection to the supporting rules.
+RuleSLM uses small language models to communicate symbolic decision rules as natural-language explanations of manufacturing quality predictions. Our study, published in Processes, examines how contextual knowledge and behavioral guidance influence explanation generation in injection moulding quality prediction. The work connects interpretable rules with accessible explanations and investigates which contextual information to provide when generating them.
 
-<div class="research-tags"><span class="research-tag">small language models</span><span class="research-tag">symbolic AI</span><span class="research-tag">quality prediction</span><span class="research-tag">smart manufacturing</span></div>
-
+<div class="research-tags"><span class="research-tag">small language models</span><span class="research-tag">human-centered XAI</span><span class="research-tag">symbolic rules</span><span class="research-tag">context selection</span><span class="research-tag">smart manufacturing</span></div>
+<div class="research-links"><a class="research-link" href="https://www.mdpi.com/2227-9717/14/19/3158">Paper</a><a class="research-link" href="https://doi.org/10.3390/pr14193158">DOI</a></div>
 :::
 ::::
 

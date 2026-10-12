@@ -1,0 +1,15 @@
+---
+title: "RuleSLM study published in Processes"
+date: 2026-10-01
+categories: [publication, research]
+description: "Jostin Jerico Rosal and Josue Obregon examine context selection for rule-grounded explanations of manufacturing quality predictions."
+image: ../assets/img/research/ruleslm.png
+---
+
+Our paper, **“Selecting Context for Rule-Grounded Explanation Generation: A Small Language Model Study in Injection Moulding Quality Prediction,”** by **Jostin Jerico Rosal** and **Josue Obregon**, has been published in *Processes*.
+
+The study examines how small language models can express symbolic decision rules as natural-language explanations of manufacturing quality predictions. It focuses on how contextual knowledge and behavioral guidance influence the generated explanations, contributing to our research on **human-centered XAI**.
+
+Congratulations to Jostin on this publication!
+
+[Read the paper](https://doi.org/10.3390/pr14193158)

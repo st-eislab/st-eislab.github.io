@@ -136,24 +136,26 @@ topics:
   direction: smart-manufacturing-intelligence
   status: active
   public: true
-  summary: Small language models that use symbolic rules and contextual information to explain
-    manufacturing quality predictions in natural language.
+  summary: Small language models grounded in symbolic rules, with a focus on selecting
+    context for natural-language explanations of manufacturing quality predictions.
   description: >-
-    RuleSLM investigates how small language models can communicate symbolic rules as
-    natural-language explanations of manufacturing quality predictions. We examine
-    how contextual knowledge and behavioral guidance influence the quality of the
-    generated explanations. The aim is to connect the inspectability of rule-based
-    models with accessible explanations, helping users understand predictions while
-    retaining a clear connection to the supporting rules.
+    RuleSLM uses small language models to communicate symbolic decision rules as
+    natural-language explanations of manufacturing quality predictions. Our study,
+    published in Processes, examines how contextual knowledge and behavioral
+    guidance influence explanation generation in injection moulding quality
+    prediction. The work connects interpretable rules with accessible explanations
+    and investigates which contextual information to provide when generating them.
   image: assets/img/research/ruleslm.png
-  image_alt: Rule-grounded natural-language explanations for manufacturing quality prediction
+  image_alt: Symbolic rules and contextual information passed to a small language model
+    to generate a manufacturing quality explanation
   keywords:
   - small language models
-  - symbolic AI
-  - quality prediction
+  - human-centered XAI
+  - symbolic rules
+  - context selection
   - smart manufacturing
-  paper: null
-  doi: null
+  paper: https://www.mdpi.com/2227-9717/14/19/3158
+  doi: 10.3390/pr14193158
   preprint: null
   code: null
   dataset: null
