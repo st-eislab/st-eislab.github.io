@@ -58,19 +58,18 @@ directions:
   style: graph
   summary: Dynamic graph representation learning and explainability for evolving graph-structured data.
   intro: We study learning from dynamic temporal graphs and methods that make graph neural models more
-    interpretable. Current work includes DYGLA and an emerging XAI-for-GNN research line.
+    interpretable. Current work includes DyG-LA and an emerging XAI-for-GNN research line.
 
 topics:
 - id: probabilistic-rule-extraction
-  title: Probabilistic Rule Extraction from Tree Ensembles
+  title: RCProb — Probabilistic Rule Extraction from Tree Ensembles
   direction: explainable-human-centered-ai
   status: active
   public: true
   summary: Compact probabilistic rules that preserve useful predictive information from complex tree ensembles
     while improving interpretability and confidence awareness.
-  description: This line of research extends rule extraction from tree ensembles toward probabilistic
-    and calibrated symbolic models. The objective is to preserve useful predictive behavior while producing
-    compact rules whose confidence can be interpreted and assessed.
+  description: >-
+    RCProb estimates class probabilities for rules extracted from tree ensembles. It uses probabilistic evidence when combining and simplifying rules, then estimates how likely each class is for a new observation. The RuleCOSI package includes the implementation, example notebooks and experiments.
   image: assets/img/research/rule-extraction.png
   image_alt: Rule extraction from tree ensembles
   keywords:
@@ -80,10 +79,10 @@ topics:
   - symbolic explanations
   paper: null
   doi: null
-  preprint: null
-  code: null
+  preprint: https://arxiv.org/abs/2604.25304
+  code: https://github.com/jobregon1212/rulecosi
   dataset: null
-  project_url: null
+  project_url: https://jobregon1212.github.io/rulecosi/
 
 - id: trace
   title: TRACE — Agentic Explanation Generation
@@ -105,25 +104,6 @@ topics:
   - natural-language explanations
   - grounded explanations
   - XAI
-  paper: null
-  doi: null
-  preprint: null
-  code: null
-  dataset: null
-  project_url: null
-
-- id: human-centered-xai-evaluation
-  title: Human-Centered XAI Evaluation
-  direction: explainable-human-centered-ai
-  status: emerging
-  public: false
-  summary: Private research direction retained in the data file but intentionally not published yet.
-  description: Keep this record private until you decide the research direction should be disclosed publicly.
-  image: assets/img/research/xai-methods.png
-  image_alt: Explainable AI evaluation
-  keywords:
-  - XAI evaluation
-  - human-centered AI
   paper: null
   doi: null
   preprint: null
@@ -275,19 +255,14 @@ topics:
   project_url: null
 
 - id: dygla
-  title: DYGLA — Dynamic Graph Learning Representation
+  title: DyG-LA — Dynamic Graph Learning via Linear Attention and Recurrent Matrix States
   direction: graph-learning-explainability
   status: active
   public: true
   summary: Representation learning for evolving graphs to support tasks such as link prediction
     and node classification.
   description: >-
-    DYGLA investigates representation learning for graphs whose interactions and
-    relational structure evolve over time. The research focuses on capturing
-    connectivity and temporal information to support downstream tasks such as
-    link prediction and node classification. The goal is to learn representations
-    that account for changing relationships and interaction histories, supporting
-    prediction in dynamic graph settings.
+    DyG-LA models interactions that unfold over time. It combines linear attention with a matrix memory for each node. We study how well this model predicts new links and classifies nodes, and how the memory represents entities with multiple roles in a financial network.
   image: assets/img/research/dygla.png
   image_alt: Conceptual placeholder for dynamic graph learning
   keywords:
@@ -297,8 +272,8 @@ topics:
   - graph neural networks
   paper: null
   doi: null
-  preprint: null
-  code: null
+  preprint: https://arxiv.org/abs/2612.44320
+  code: https://github.com/hayat711/DyG-LA
   dataset: null
   project_url: null
 

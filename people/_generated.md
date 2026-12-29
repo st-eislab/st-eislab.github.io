@@ -5,8 +5,8 @@
 
 ::: {.member-grid}
 ::: {.member-card}
-![](../assets/img/people/raksmey_portrait.jpg){.member-photo fig-alt="Portrait of Raksmey Pahn"}
-<div class="member-name">Raksmey Pahn</div>
+![](../assets/img/people/raksmey_portrait.jpg){.member-photo fig-alt="Portrait of Raksmey Phann"}
+<div class="member-name">Raksmey Phann</div>
 <div class="member-role">PhD Student · since Sep 2025</div>
 <div class="member-topics"><span class="topic-badge topic-energy">Battery SOH</span><span class="topic-badge topic-xai">XAI</span></div>
 

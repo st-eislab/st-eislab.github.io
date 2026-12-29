@@ -22,8 +22,8 @@ The site is deliberately **data-driven**. For normal updates, edit YAML, BibTeX,
 | Add / edit a research topic | `_data/research.yml` |
 | Hide / reveal a research topic | `_data/research.yml` |
 | Change the three homepage research highlights | `_data/research.yml` |
-| Add a working paper | `_data/manuscripts.yml` |
-| Add a submitted / under-review manuscript | `_data/manuscripts.yml` |
+| Track unpublished work | Private research tracker |
+| List a public preprint | `_data/manuscripts.yml` |
 | Add a published journal article | `publications/references.bib` |
 | Add a published conference paper | `publications/references.bib` |
 | Add a book chapter | `publications/references.bib` |
@@ -34,7 +34,7 @@ The site is deliberately **data-driven**. For normal updates, edit YAML, BibTeX,
 | Add a funded project later | `_data/projects.yml` |
 | Edit PI block / PI links | `people/index.qmd` |
 | Edit homepage headline / text / hero image | `index.qmd` |
-| Edit Teaching page | `teaching.qmd` |
+| Update courses | Personal website, `teaching.qmd` |
 
 ---
 
@@ -328,7 +328,7 @@ When you are ready to show it:
 public: true
 ```
 
-This is useful for exploratory research or ideas you do not yet want on the public website.
+The source repository is public. Keep confidential material outside it. This flag only controls the rendered page.
 
 ---
 
@@ -415,86 +415,28 @@ If you later want it on the homepage, set `homepage: true` and set another direc
 
 # Manuscripts and Publications
 
-## 12. Add a working paper
+## 12. Decide what to list
 
-Edit:
+Keep prospective titles, target journals and private submission details in a separate tracker. Use the Research page to describe ongoing work. Add a manuscript to Publications when it has a public preprint.
 
-```text
-_data/manuscripts.yml
-```
+## 13. Add a public preprint
 
-A working paper only needs a title:
+Append a record to `preprints` in `_data/manuscripts.yml`.
 
 ```yaml
-working:
-  - title: "Tentative title of the paper"
+preprints:
+  - title: "Exact public title"
+    authors: "Names as listed on the preprint"
+    year: 2026
+    preprint: "https://arxiv.org/abs/2612.44320"
+    submitted: true
 ```
 
-Multiple papers:
+Use the paper’s own HTTPS URL and optionally add `code`. Omit `submitted` for a preprint that has not been submitted. Use `preprints: []` for an empty list.
 
-```yaml
-working:
-  - title: "Tentative Paper A"
-  - title: "Tentative Paper B"
-```
+## 14. Acceptance and publication
 
-Working papers appear under **Working Papers**.
-
----
-
-## 13. Add a submitted / under-review manuscript
-
-Edit:
-
-```text
-_data/manuscripts.yml
-```
-
-Example:
-
-```yaml
-submitted:
-  - title: "Probabilistic Rule Extraction from Tree Ensembles"
-    venue: "Expert Systems with Applications"
-    submitted_date: "2026-09"
-    preprint: "https://arxiv.org/abs/..."
-    code:
-    quartile: "Q1"
-```
-
-Only `title` is essential. The others are optional.
-
-Supported fields currently are:
-
-```yaml
-title:
-venue:
-submitted_date:
-preprint:
-code:
-quartile:
-```
-
-The page heading is generated automatically as:
-
-```text
-Submitted / Under Review
-```
-
-If the list is empty, the section disappears.
-
----
-
-## 14. When a submitted paper becomes published
-
-Do two things:
-
-1. Remove it from `submitted:` in `_data/manuscripts.yml`.
-2. Add the final bibliographic record to `publications/references.bib`.
-
-Optionally, also create a News item announcing the acceptance/publication.
-
----
+Remove the preprint entry when adding its accepted or published version to `publications/references.bib`. Use a unique key and add `status = {accepted}` until proceedings or publication details are available. Then remove that field and supply the DOI and final metadata. See sections 16–17 for the lab conference flag.
 
 ## 15. Add a published journal article
 
@@ -537,10 +479,13 @@ If a DOI exists, the site creates the DOI link automatically.
 
 ## 16. Add an international conference paper
 
+Include the field `eislab = {yes}` for student or alumni work from this lab. Leave it out of other conference entries to keep them on the personal site only.
+
 Use `@inproceedings`:
 
 ```bibtex
 @inproceedings{Obregon2027Conference,
+  eislab    = {yes},
   author    = {Josue Obregon and Coauthor Name},
   title     = {Title of the Conference Paper},
   booktitle = {Proceedings of the Conference Name},
@@ -570,6 +515,7 @@ Example:
 
 ```bibtex
 @inproceedings{Obregon2027Domestic,
+  eislab    = {yes},
   author    = {Josue Obregon and Coauthor Name},
   title     = {Paper Title},
   booktitle = {Conference Name},
@@ -610,7 +556,7 @@ Use standard BibTeX `@incollection`:
 }
 ```
 
-It automatically appears under **Book Chapters**.
+Book chapters appear on the personal site. Add `eislab = {yes}` only for lab chapters.
 
 ---
 
@@ -942,13 +888,11 @@ Student cards are **not** edited here; they come from `_data/people.yml`.
 
 ---
 
-## 27. Edit the Teaching page
+## 27. Teaching and personal profile
 
-Edit:
+Maintain the courses in the personal Quarto project. In the lab project, `teaching.qmd` preserves older bookmarks with links to the personal Teaching page and lecture slides. The personal homepage is linked in `_quarto.yml` and `people/index.qmd`.
 
-```text
-teaching.qmd
-```
+The Quarto post-render hook in `_scripts/external_links.py` opens external web links in a new tab. Local pages and email addresses keep their normal behavior.
 
 ---
 
@@ -1163,7 +1107,7 @@ because the website may display them as real content.
 
 ## 37. Paper is submitted
 
-1. Add it under `submitted:` in `_data/manuscripts.yml`.
+1. If a public preprint exists, set `submitted: true` on its record in `_data/manuscripts.yml`.
 2. Add preprint/code links if public.
 3. Run `quarto render`.
 
@@ -1183,7 +1127,7 @@ No News post is normally necessary.
 
 ## 39. Lab attends a conference
 
-1. Add any published conference paper to `publications/references.bib`.
+1. Update the record in `publications/references.bib`. Use `eislab = {yes}` for lab conference papers.
 2. Create a conference News post in `news/`.
 3. Put event photos in `gallery/conferences/` and edit `gallery/conferences/index.qmd`.
 4. Run `quarto render`.
@@ -1209,7 +1153,7 @@ For routine maintenance, think in terms of **content records**, not web layout:
 new student      → _data/people.yml
 student graduates → _data/people.yml
 new research     → _data/research.yml
-working/submitted paper → _data/manuscripts.yml
+public preprint → _data/manuscripts.yml
 published paper  → publications/references.bib
 news             → one new news/*.qmd file
 gallery photos   → the relevant gallery/<album>/ folder

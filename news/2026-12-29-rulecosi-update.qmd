@@ -1,0 +1,10 @@
+---
+title: "RuleCOSI adds examples for RCProb and RuleLat"
+date: 2026-12-29
+categories: [software, research]
+description: "New notebooks show how to estimate class probabilities and visualize decision rules."
+---
+
+The [RuleCOSI package](https://github.com/jobregon1212/rulecosi) now includes example notebooks for RCProb and RuleLat. RCProb estimates class probabilities for each decision rule. RuleLat shows how the rules relate to one another in a concept lattice.
+
+The update also includes the experimental code for the [RCProb preprint](https://arxiv.org/abs/2604.25304) and a new [documentation site](https://jobregon1212.github.io/rulecosi/).

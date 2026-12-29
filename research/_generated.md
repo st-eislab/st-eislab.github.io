@@ -9,12 +9,12 @@ Our methodological core focuses on AI systems whose decisions can be inspected a
 ![](assets/img/research/rule-extraction.png){.research-fig fig-alt="Rule extraction from tree ensembles"}
 
 ::: {.research-body}
-### Probabilistic Rule Extraction from Tree Ensembles 
+### RCProb — Probabilistic Rule Extraction from Tree Ensembles 
 
-This line of research extends rule extraction from tree ensembles toward probabilistic and calibrated symbolic models. The objective is to preserve useful predictive behavior while producing compact rules whose confidence can be interpreted and assessed.
+RCProb estimates class probabilities for rules extracted from tree ensembles. It uses probabilistic evidence when combining and simplifying rules, then estimates how likely each class is for a new observation. The RuleCOSI package includes the implementation, example notebooks and experiments.
 
 <div class="research-tags"><span class="research-tag">probabilistic rules</span><span class="research-tag">tree ensembles</span><span class="research-tag">calibration</span><span class="research-tag">symbolic explanations</span></div>
-
+<div class="research-links"><a class="research-link" href="https://arxiv.org/abs/2604.25304">Preprint</a><a class="research-link" href="https://github.com/jobregon1212/rulecosi">Code</a><a class="research-link" href="https://jobregon1212.github.io/rulecosi/">Project</a></div>
 :::
 ::::
 
@@ -114,18 +114,18 @@ This emerging research explores process mining and counterfactual explanations f
 
 ## Graph Learning & Explainability {#graph-learning-explainability}
 
-We study learning from dynamic temporal graphs and methods that make graph neural models more interpretable. Current work includes DYGLA and an emerging XAI-for-GNN research line.
+We study learning from dynamic temporal graphs and methods that make graph neural models more interpretable. Current work includes DyG-LA and an emerging XAI-for-GNN research line.
 
 :::: {.research-card}
 ![](assets/img/research/dygla.png){.research-fig fig-alt="Conceptual placeholder for dynamic graph learning"}
 
 ::: {.research-body}
-### DYGLA — Dynamic Graph Learning Representation 
+### DyG-LA — Dynamic Graph Learning via Linear Attention and Recurrent Matrix States 
 
-DYGLA investigates representation learning for graphs whose interactions and relational structure evolve over time. The research focuses on capturing connectivity and temporal information to support downstream tasks such as link prediction and node classification. The goal is to learn representations that account for changing relationships and interaction histories, supporting prediction in dynamic graph settings.
+DyG-LA models interactions that unfold over time. It combines linear attention with a matrix memory for each node. We study how well this model predicts new links and classifies nodes, and how the memory represents entities with multiple roles in a financial network.
 
 <div class="research-tags"><span class="research-tag">dynamic graphs</span><span class="research-tag">temporal graphs</span><span class="research-tag">representation learning</span><span class="research-tag">graph neural networks</span></div>
-
+<div class="research-links"><a class="research-link" href="https://arxiv.org/abs/2612.44320">Preprint</a><a class="research-link" href="https://github.com/hayat711/DyG-LA">Code</a></div>
 :::
 ::::
 

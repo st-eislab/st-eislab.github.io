@@ -61,20 +61,11 @@ Edit `_data/research.yml`.
 
 A topic's `image` is just a path, so you can replace a conceptual image with a published paper figure later without touching the page layout.
 
-## Working / submitted manuscripts
+## Preprints and publications
 
-Edit `_data/manuscripts.yml`.
+Use `_data/manuscripts.yml` for public preprints. Give the title, authors, year and preprint URL. Include `submitted: true` only when applicable and add a code link if available. Keep private information outside this public repository.
 
-- `working`: title is enough.
-- `submitted`: title is required; venue, submission date, preprint, code, and quartile are optional.
-
-The section "Submitted / Under Review" is generated automatically. Empty categories do not appear.
-
-## Published papers
-
-Edit `publications/references.bib`. Published outputs are generated automatically from BibTeX.
-
-The publication generator separates journal articles, international conference papers, book chapters, domestic conference papers, and domestic journal articles. Add the optional custom field `scope = {domestic}` to a published BibTeX entry when it should be placed in a domestic category.
+In `publications/references.bib`, all journal articles appear on the lab site. Add `eislab = {yes}` for lab conference entries, `scope = {domestic}` for Korean conferences and `status = {accepted}` before publication. Remove the accepted flag when the proceedings appear. The full guide is in EIS_SITE_MAINTENANCE.md.
 
 ## Funded projects
 
@@ -88,7 +79,7 @@ For events with many photos, use both: a short News item with one representative
 
 ## Gallery
 
-Put event images under `assets/img/gallery/` and update the appropriate gallery `.qmd` page. This part remains intentionally manual because each event usually benefits from a selected cover image and captions.
+Put event images in the corresponding album under `gallery/` and update the appropriate gallery `.qmd` page. This part remains intentionally manual because each event usually benefits from a selected cover image and captions.
 
 ## Publish
 

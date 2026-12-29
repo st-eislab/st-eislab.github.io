@@ -16,7 +16,7 @@ Research interests: explainable and human-centered AI, interpretable machine lea
 
 Ph.D. Industrial & Management Systems Engineering, Kyung Hee University (2020). Office: Frontier Building Rm. 915.
 
-<span class="pi-links">[<i class="bi bi-envelope-fill"></i> Email](mailto:jobregon@seoultech.ac.kr) &nbsp; [<i class="bi bi-github"></i> GitHub](https://github.com/jobregon1212) &nbsp; [<i class="bi bi-mortarboard-fill"></i> Google Scholar](https://scholar.google.com/citations?user=KjvxM5gAAAAJ)</span>
+<span class="pi-links">[<i class="bi bi-globe"></i> Personal website](https://jobregon1212.github.io/) &nbsp; [<i class="bi bi-envelope-fill"></i> Email](mailto:jobregon@seoultech.ac.kr) &nbsp; [<i class="bi bi-github"></i> GitHub](https://github.com/jobregon1212) &nbsp; [<i class="bi bi-mortarboard-fill"></i> Google Scholar](https://scholar.google.com/citations?user=KjvxM5gAAAAJ) &nbsp; [ORCID](https://orcid.org/0000-0002-4021-7672)</span>
 :::
 ::::
 

@@ -25,7 +25,7 @@ Open <http://localhost:8000>. Navigation uses the already-rendered HTML, so clic
 - `_data/people.yml` — current students and alumni
 - `_data/topic_styles.yml` — consistent research-topic badge styles
 - `_data/research.yml` — research directions and active/emerging topics
-- `_data/manuscripts.yml` — working and submitted/under-review manuscripts
+- `_data/manuscripts.yml` — public preprints only, with optional submission status
 - `_data/projects.yml` — funded projects; an empty file means no Projects section is shown
 - `publications/references.bib` — published scholarly outputs
 - `news/` — one `.qmd` per news item
