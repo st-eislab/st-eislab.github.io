@@ -4,8 +4,12 @@ toc: true
 toc-depth: 2
 ---
 
-Publications of the EIS Lab and its principal investigator. For citation metrics, see [Google Scholar](https://scholar.google.com/citations?user=KjvxM5gAAAAJ).
+This page includes EIS Lab preprints and conference papers by our students and alumni, along with journal articles by lab members and the principal investigator. See [Google Scholar](https://scholar.google.com/citations?user=KjvxM5gAAAAJ) for citation metrics.
 
 {{< include _manuscripts.md >}}
 
 {{< include _generated.md >}}
+
+## Conference presentations
+
+[2026 Spring Joint Conference, Gyeongju](../news/2026-06-04-kiee-conference.qmd) · Presentations by Hayat Hassanpour, Jostin Jerico Rosal and Raksmey Phann.

@@ -3,7 +3,7 @@ title: "Hayat and Jostin completed their master's degrees"
 date: 2026-08-20
 categories: [graduation, people]
 description: "EIS Lab congratulates Hayat Hassanpour and Jostin Jerico Rosal on completing their master's degrees at SeoulTech."
-image: ../assets/img/news/graduation-2026.jpg
+image: ../gallery/graduations/20260820_graduation02.jpg
 ---
 
 EIS Lab congratulates **Hayat** and **Jostin** on completing their master's degrees at **Seoul National University of Science and Technology (SeoulTech)** on August 20, 2026.

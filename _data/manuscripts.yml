@@ -1,38 +1,15 @@
-# Current manuscripts are maintained separately from published BibTeX entries.
-# Empty optional fields are not rendered.
-
-submitted:
+# List public preprints only. Remove a record when adding the final publication.
+# Use submitted: true only after submission. Do not store confidential details here.
+preprints:
+  - title: "DyG-LA: Dynamic Graph Learning via Linear Attention and Recurrent Matrix States"
+    authors: "Hayatullah Hassanpour and Josue Obregon"
+    year: 2026
+    preprint: https://arxiv.org/abs/2612.44320
+    code: https://github.com/hayat711/DyG-LA
+    submitted: true
   - title: "RCProb: Probabilistic rule extraction from classification tree ensembles"
-    venue: "Expert Systems with Applications"
-    submitted_date: "2026-09"
-    preprint: "https://doi.org/10.48550/arXiv.2604.25304"
-    #code:
-    quartile: "Q1"
-
-  - title: "Meteorological information, spatial configuration and interval reliability in multi-site, multi-horizon wind power forecasting"
-    venue: "Applied Energy"
-    submitted_date: "2026-10"
-    #preprint: 
-    #code:
-    quartile: "Q1"
-    
-working:
-  - title: "Adaptive Physics-Guided Network for Cross-Cell State-of-Health Estimation Using Partial-Charging Electrochemical Impedance Spectroscopy"
-
-  - title: "Ontological Commitments in Knowledge Reuse for Expert Systems: A Preventive Framework"
-
-  - title: "DyG-LA: Dynamic Graph Representation Learning via Linear Attention and Recurrent Matrix States"
-
-  - title: "TRACE: Transparent Agentic Framework for Natural Language Explanations in Smart Manufacturing"
-
-# Examples:
-# submitted:
-#   - title: "Paper title"
-#     venue: "Expert Systems with Applications"
-#     submitted_date: "2026-09"
-#     preprint: "https://arxiv.org/abs/..."
-#     code:
-#     quartile: "Q1"
-#
-# working:
-#   - title: "Tentative working-paper title"
+    authors: "Josue Obregon"
+    year: 2026
+    preprint: https://arxiv.org/abs/2604.25304
+    code: https://github.com/jobregon1212/rulecosi
+    submitted: true

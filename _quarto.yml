@@ -1,6 +1,9 @@
 project:
   type: website
   output-dir: _site
+  post-render: python _scripts/external_links.py
+  render:
+    - "**/*.qmd"
   pre-render:
     - python _scripts/build_people.py
     - python _scripts/build_research.py
@@ -30,9 +33,7 @@ website:
       - text: "News"
         href: news/index.qmd
       - text: "Gallery"
-        href: gallery/index.qmd
-      - text: "Teaching"
-        href: teaching.qmd
+        href: gallery/index.qmd      
     right:
       - icon: github
         href: https://github.com/st-eislab
@@ -65,7 +66,7 @@ format:
       dark: [cosmo, assets/scss/eislab-dark.scss]
     toc: false
     smooth-scroll: true
-    link-external-newwindow: true
+    link-external-newwindow: false
     lightbox: true
     grid:
       body-width: 1050px
@@ -74,6 +75,14 @@ format:
           <link rel="preconnect" href="https://fonts.googleapis.com">
           <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
           <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lexend:wght@500;600;700&display=swap" rel="stylesheet">
+          <style>
+          @media (max-width: 400px) {
+            .hero-split .hero-text, .hero-split .hero-art, .pi-row .pi-details {
+              min-width: 100%;
+              overflow-wrap: anywhere;
+            }
+          }
+          </style>
 
 execute:
   freeze: auto

@@ -135,6 +135,10 @@ def make_card(entry: dict) -> str:
     if clean(entry.get("volume", "")): extras.append(f"vol. {clean(entry['volume'])}")
     if clean(entry.get("pages", "")): extras.append(f"pp. {clean(entry['pages'])}")
     venue_line = venue + (f", {', '.join(extras)}" if extras else "")
+    if entry.get("eid") or entry.get("article-number"):
+        venue_line += ", article " + (entry.get("eid") or entry["article-number"])
+    if entry.get("status", "").lower() == "accepted":
+        venue_line += " (accepted)"
     links = []
     doi = clean(entry.get("doi", ""))
     if doi: links.append(f'<a href="https://doi.org/{doi}" target="_blank">DOI</a>')
@@ -150,7 +154,12 @@ def make_card(entry: dict) -> str:
 def main():
     entries = parse_bib(BIB_FILE.read_text(encoding="utf-8"))
     groups = {name: [] for name in SECTION_ORDER}
+    keys = [e["ID"].lower() for e in entries]
+    if len(keys) != len(set(keys)):
+        raise ValueError("Duplicate BibTeX keys in references.bib")
     for entry in entries:
+        if entry["ENTRYTYPE"] != "article" and entry.get("eislab", "").lower() != "yes":
+            continue
         section = section_for(entry)
         if section:
             groups[section].append(entry)
