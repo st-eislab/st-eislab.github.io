@@ -13,7 +13,7 @@ project:
 website:
   title: "EIS Lab @ SeoulTech"
   description: "Explainable Intelligent Systems Lab — explainable and human-centered AI for industrial and energy intelligence."
-  site-url: "https://st-eislab.github.io"
+  site-url: "https://eis.seoultech.ac.kr"
   favicon: assets/img/favicon.png
   image: assets/img/logo-horizontal.png
   open-graph: true
@@ -56,7 +56,7 @@ website:
       - text: "People"
         href: people/index.qmd
     right: |
-      © 2026 EIS Lab @ SeoulTech<br>
+      © 2027 EIS Lab @ SeoulTech<br>
       Built with [Quarto](https://quarto.org)
 
 format:
